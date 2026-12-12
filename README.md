@@ -29,6 +29,7 @@
 ## Email research
 
 - [buster](https://github.com/sham00n/buster) - A toolkit for email reconnaissance.
+- [FairValid](https://github.com/moonlitnayeem/fairvalid-ai) - Connects agents to hosted validation of supplied email addresses; account required, with limited free credits and paid usage.
 - [holehe](https://github.com/megadose/holehe) - Checks whether an email address is associated with accounts on supported services.
 
 ## OSINT automation
